@@ -18,7 +18,5 @@ For now, this is a record for some of the necessary steps to run through our sof
 Note: make sure that the markers list given to the CNV calling algorithm is a match to the markers list given in both phasing algorithm and the BAF data.
 
 ## Dealing with a list of _de novo_ duplications:
-I have a script ~/CNVanalysis/CNV-pythonlib/calPu1_list.py to process a list of de novo duplications and output a list of results. The format of input list of de novo duplications should be as follows:
-
-which includes essential information about the offspring sample name, chromosome number, start snp, end snp, start position, and end position.
+I have a script ~/CNVanalysis/CNV-pythonlib/calPu1_list.py to process a list of de novo duplications and output a list of results. The input file should include essential information about the offspring sample name, chromosome number, start snp, end snp, start position, and end position.
 
