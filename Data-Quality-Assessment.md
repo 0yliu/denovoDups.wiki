@@ -40,4 +40,7 @@ The input files for **get_STD_list.py** and **get_CR_list.py** are:
 2. **missingLabel**: 
 3. **outputFilename**: The filename contains the output results.
 
-
+An example of code is shown here:
+```
+./get_STD_list.py test_fullpath.txt - test_STD_results.txt
+```
