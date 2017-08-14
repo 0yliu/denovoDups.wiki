@@ -18,4 +18,16 @@ When we evaluate the data quality, we do not actually need the position-ordered 
 # Single Sample Assessment:
 The python script to calculate several data quality scores are located at myLib.py. (You can find it here at the repository, or on our Haps machines, under my username, ~/CNVanalysis/CNV-pythonlib/myLib.py). 
 
+1. **[hetBAF_mean, hetBAF_median, hetBAF_std] = myLib.calBAF_stat(filename, missingLabel)**:
+
+Function **myLib.calBAF_stat** output three statistics of the BAF values of all the heterozygous markers in sample (filename). Here, the input format of **filename** should follow the input requirement as above. **missingLabel** is the label being used to represent the missing value in the input data **filename**, for example "-".
+
+2. **[LRR_mean, LRR_median, LRR_std] = myLib.calLRR_stat(filename,missingLabel)**:
+
+Function **myLib.calLRR_stat** output three statistics of the LRR values of all the markers in sample (filename). Here, the input format of **filename** should follow the input requirement as above. **missingLabel** is the label being used to represent the missing value in the input data **filename**, for example "-".
+
+3. **missingCallRate = myLib.calMissingCallRate(filename, missingLabel)**:
+
+Function **myLib.calMissingCallRate** output the sample level missing genotype call rate of sample (filename). Here, the input format of **filename** should follow the input requirement as above. **missingLabel** is the label being used to represent the missing value in the input data **filename**, for example "-".
+
 # List of Samples Assessment:
