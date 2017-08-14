@@ -32,3 +32,12 @@ Function **myLib.calMissingCallRate** output the sample level missing genotype c
 
 # List of Samples Assessment:
 To run a list of sample files and output a list of filenames along with their data quality scores, we can use the code: **~/CNVanalysis/CNV-pythonlib/get_STD_list.py** and **~/CNVanalysis/CNV-pythonlib/get_CR_list.py**.
+
+## The input format:
+The input files for **get_STD_list.py** and **get_CR_list.py** are:
+
+1. **fileListName**: a list of full path filenames of all the samples we want to evaluate. 
+2. **missingLabel**: 
+3. **outputFilename**: The filename contains the output results.
+
+
