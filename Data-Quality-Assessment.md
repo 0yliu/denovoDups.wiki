@@ -1,7 +1,11 @@
 # Input Data Requirement:
 Each sample you want to evaluate the quality using these part of code should have 7 columns with the header line:
 
-**SNP.Name      Chr      Position        BAF     LRR     G1      G2**
+|SNP.Name  |   Chr   |   Position  |      BAF  |   LRR   |  G1   |   G2  |
+|------  |  ------  |  ------  |  ------  |  ------  |  ------  |  ------ |
+|rs12255619  | 10  | 88481 | 0.0015 | -0.0789 |  A   |    A |
+|rs11591988  | 10  | 116070 | 0.9999 | 0.2305 | G   |    G |
+|rs4508132  |  10  | 121636 | 0.4545 | -0.0168 ｜ -  ｜   - ｜
 
 1. **SNP.Name**: this is the SNP name being used as an identifier, it should be unique.
 2. **Chr**: the chromosome numbers.
