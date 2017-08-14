@@ -46,7 +46,10 @@ The input files for **get_STD_list.py** and **get_CR_list.py** are:
 
 An example of code is shown here:
 ```
-./get_STD_list.py test_fullpath.txt - test_STD_results.txt
+./get_STD_list.py \
+  test_fullpath.txt \
+  - \
+  test_STD_results.txt
 ```
 
 ## Genomic region evaluation:
