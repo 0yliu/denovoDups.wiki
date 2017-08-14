@@ -48,3 +48,13 @@ An example of code is shown here:
 ```
 ./get_STD_list.py test_fullpath.txt - test_STD_results.txt
 ```
+
+## Genomic region evaluation:
+1. **PC = myLib.getPhaseConcordanceScore(hapLOH_Dir,sampleID,markerFilename,startSNP,endSNP)**:
+
+Function **myLib.getPhaseConcordanceScore** calculate the phase concordance score for the given genomic region. It requires the input of:
++ **hapLOH_Dir**: The directory where contains all the hapLOH output (*.informative, and *.switch_enumeration).
++ **sampleID**: The sampleID corresponding to each filename in the hapLOH output.
++ **markerFilename**: An position-ordered SNP Names ID list.
++ **startSNP**: The SNP name of the first marker in the evaluating genomic region.
++ **endSNP**: The SNP name of the last marker in the evaluating genomic region.
