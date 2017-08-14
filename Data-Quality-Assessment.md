@@ -31,3 +31,4 @@ Function **myLib.calLRR_stat** output three statistics of the LRR values of all 
 Function **myLib.calMissingCallRate** output the sample level missing genotype call rate of sample (filename). Here, the input format of **filename** should follow the input requirement as above. **missingLabel** is the label being used to represent the missing value in the input data **filename**, for example "-".
 
 # List of Samples Assessment:
+To run a list of sample files and output a list of filenames along with their data quality scores, we can use the code: **~/CNVanalysis/CNV-pythonlib/get_STD_list.py** and **~/CNVanalysis/CNV-pythonlib/get_CR_list.py**.
