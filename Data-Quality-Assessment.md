@@ -1,3 +1,8 @@
+# Quick Start Guide:
+We create a set of functions to calculate the quality measurements for array samples and CNV calls. For now, we have only applied to array data (including Illumina and Affy array). As an overview, we list all the quality measurements as well as the brief description for each one we can calculate in this section. And we illustrate the functions in several examples.
+
+
+
 # Input Data Requirement:
 Each sample you want to evaluate the quality using these part of code should have 7 columns with the header line:
 
